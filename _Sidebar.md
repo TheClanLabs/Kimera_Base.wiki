@@ -4,5 +4,4 @@
 
 Otros proyectos DIY Mestastic:
 
-[Hydra]
-(https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb)
+[Hydra](https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb)
