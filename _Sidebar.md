@@ -31,3 +31,5 @@ Otros proyectos DIY Mestastic:
 [MeshAdventurer](https://github.com/chrismyers2000/MeshAdventurer)
 
 [MeshAdv-Pi-Hat](https://github.com/chrismyers2000/MeshAdv-Pi-Hat)
+
+[Nexio](https://github.com/valzzu/meshtastic-pcbs/tree/main/Nexio)
