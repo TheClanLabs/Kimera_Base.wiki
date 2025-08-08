@@ -27,3 +27,5 @@ Otros proyectos DIY Mestastic:
 [Nibble](https://github.com/RetiaLLC/38c3-Meshtastic)
 
 [ikoka_nano](https://ndoo.sg/projects:amateur_radio:meshtastic:diy_devices:ikoka_nano)
+
+[MeshAdventurer](https://github.com/chrismyers2000/MeshAdventurer)
