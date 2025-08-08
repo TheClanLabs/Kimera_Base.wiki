@@ -11,5 +11,7 @@ Revisando los proyectos, el más parecido a lo que busco sería el proyecto [Hyd
 La tentación de llamar al dispositivo Fakehydra me rondó por la cabeza pero me pareció mucho mejor seguir con los nombres de animales mitológicos que inició Hidra y llamarlo Kimera, aunque también influyó el que al principio me pareció una quimera lograrlo.
 Según va avanzando el proyecto lo veo cada vez más factible y veremos el resultado pronto. Si al final no funciona la inversión realizada no va a suponer ningún quebranto económico y habré ganado experiencia en el mundo del Diy de Meshtastic. Si sale, todos habremos ganado.
 
-Un cordial abrazo por parte del creador de Kimeras
+Un cordial abrazo por parte del perseguidor de Kimeras
+
 Eduardo Manuel Guirado Tristán
+
