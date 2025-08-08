@@ -1,0 +1,1 @@
+Independientemente del estado del proyecto Kimera Base descrito en este sitio, los autores no se hacen responsables de cualquier funcionamiento incorrecto, daño por mal uso, daño físico o daño moral que pueda sufrir cualquier persona debido a la información aquí proporcionada.
