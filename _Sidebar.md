@@ -33,3 +33,5 @@ Otros proyectos DIY Mestastic:
 [MeshAdv-Pi-Hat](https://github.com/chrismyers2000/MeshAdv-Pi-Hat)
 
 [Nexio](https://github.com/valzzu/meshtastic-pcbs/tree/main/Nexio)
+
+[Meshtastic-DIY de NanoVHF](https://github.com/NanoVHF/Meshtastic-DIY)
