@@ -29,3 +29,5 @@ Otros proyectos DIY Mestastic:
 [ikoka_nano](https://ndoo.sg/projects:amateur_radio:meshtastic:diy_devices:ikoka_nano)
 
 [MeshAdventurer](https://github.com/chrismyers2000/MeshAdventurer)
+
+[MeshAdv-Pi-Hat(https://github.com/chrismyers2000/MeshAdv-Pi-Hat)
