@@ -5,6 +5,8 @@ Indice:
 [Objetivos](https://github.com/TheClanLabs/Kimera_Base/wiki/Objetivos)
 
 [Elementos](https://github.com/TheClanLabs/Kimera_Base/wiki/Elementos)
+
+[Diagrama](https://github.com/TheClanLabs/Kimera_Base/wiki/Diagrama)
 ***
 Otros proyectos DIY Mestastic:
 
