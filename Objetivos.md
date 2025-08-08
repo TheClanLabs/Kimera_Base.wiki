@@ -1,5 +1,3 @@
-# Objetivos
-
 1. Usar como fuente de alimentación la proporcionada por el kit de desarrollo, normalmente un conector USB-C.
 2. Implementar un módulo de radiofrecuencia de gran potencia, aunque luego se ajuste a la potencia máxima legal.
 3. Se trata de diseñar una PBC para un nodo estacionario por lo que se puede prescindir de GPS.
