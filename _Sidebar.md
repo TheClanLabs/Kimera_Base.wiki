@@ -25,3 +25,5 @@ Otros proyectos DIY Mestastic:
 [WashTastic](https://github.com/valzzu/meshtastic-pcbs/tree/main/WashTastic)
 
 [Nibble](https://github.com/RetiaLLC/38c3-Meshtastic)
+
+[ikoka_nano](https://ndoo.sg/projects:amateur_radio:meshtastic:diy_devices:ikoka_nano)
