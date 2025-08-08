@@ -21,3 +21,5 @@ Otros proyectos DIY Mestastic:
 [Faketek](https://github.com/gargomoma/fakeTec_pcb)
 
 [Meshtastic de Vlastimil Slinták](https://uart.cz/en/2534/solar-mppt-charger-for-meshtastic/)
+
+[WashTastic](https://github.com/valzzu/meshtastic-pcbs/tree/main/WashTastic)
