@@ -19,3 +19,5 @@ Otros proyectos DIY Mestastic:
 [Hydra](https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb)
 
 [Faketek](https://github.com/gargomoma/fakeTec_pcb)
+
+[Meshtastic de Vlastimil Slinták](https://uart.cz/en/2534/solar-mppt-charger-for-meshtastic/)
