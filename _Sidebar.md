@@ -11,6 +11,8 @@ Indice:
 [Apariencia](https://github.com/TheClanLabs/Kimera_Base/wiki/Apariencia)
 
 [Estado del proyecto](https://github.com/TheClanLabs/Kimera_Base/wiki/Estado_del_proyecto)
+
+[Aviso legal](https://github.com/TheClanLabs/Kimera_Base/wiki/Aviso_legal)
 ***
 Otros proyectos DIY Mestastic:
 
