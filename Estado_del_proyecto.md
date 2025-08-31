@@ -8,4 +8,6 @@
 
 * 19/8/2025 Prueba de la instalación del firmware de Meshtastic en ESP32-WROOM-32U satisfactoria.
 
+* 30/8/2025 Se soldaron los componentes, se conectó y se integró en la malla de Madrid para pruebas.
+
 Nota: Los precios corresponden a lo abonado en la fecha concreta en que se compró incluyendo transporte e impuestos. Esta cifra puede ser diferente si la compra se realiza en otras fechas o a otros proveedores. 
